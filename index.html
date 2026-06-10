@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>암 환자 식단 관리 앱</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>암 환자 식단 관리 앱</h1>
+
+    <p>날짜별 식단을 기록하고 관리하세요.</p>
+
+    <label>날짜</label>
+    <input type="date" id="date">
+
+    <label>아침 식단</label>
+    <input type="text" id="breakfast">
+
+    <label>점심 식단</label>
+    <input type="text" id="lunch">
+
+    <label>저녁 식단</label>
+    <input type="text" id="dinner">
+
+    <label>메모</label>
+    <textarea id="memo"></textarea>
+
+    <button onclick="addMeal()">
+        식단 저장
+    </button>
+
+    <hr>
+
+    <div id="mealList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
